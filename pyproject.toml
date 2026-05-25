@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "me-system"
+version = "0.1.0"
+description = "Deterministic knowledge network from technical documents — no LLM, no training, no internet"
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.10"
+keywords = ["knowledge-graph", "deterministic", "offline", "raspberry-pi", "wissen",
+    "deterministic-ai", "non-ml-ai", "symbolic-ai", "knowledge-network",
+    "expert-system", "cybernetics", "offline-first", "no-llm", "reproducible-ai"]
+
+[project.urls]
+Source = "https://github.com/StefanRohringer/me-system"
+Tracker = "https://github.com/StefanRohringer/me-system/issues"
+
+[project.scripts]
+me-status = "me_system.me_trigger:status"
+me-cycle = "me_system.me_trigger:trigger_cycle"

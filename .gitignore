@@ -1,0 +1,34 @@
+# ME-System .gitignore
+
+# Projekt-Datenbank (Benutzer-projektspezifisch)
+me_state.db
+*.db
+
+# Logs
+logs/
+*.log
+
+# Quelltexte (Benutzerprojekt)
+txt_extracted/
+dokumente/
+analysen/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+venv/
+.venv/
