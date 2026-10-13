@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Deterministic knowledge network from technical documents — no LLM, no training, no internet"
 readme = "README.md"
 license = {text = "GPL-3.0-or-later"}
+authors = [{name = "Stefan Rohringer"}]
 requires-python = ">=3.10"
 keywords = ["knowledge-graph", "deterministic", "offline", "raspberry-pi", "wissen",
     "deterministic-ai", "non-ml-ai", "symbolic-ai", "knowledge-network",
