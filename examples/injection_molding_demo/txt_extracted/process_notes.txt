@@ -1,0 +1,6 @@
+Injection Molding Process Notes (Demo)
+======================================
+Material: PC/ABS blend, drying temperature 90 C for 4 hours, target moisture below 0.02%.
+Melt temperature: 250 C to 270 C. Mold temperature: 70 C to 90 C.
+Packing pressure: 650 bar for 3.5 s to avoid sink marks near mounting ribs.
+Cooling time: 18 s depending on nominal wall thickness (2.5 mm).

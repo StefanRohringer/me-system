@@ -1,0 +1,5 @@
+Quality Inspection Criteria (Demo)
+==================================
+Good part criterion: all 3 snap levers fully closed and free of short shots or burn marks.
+Cycle time monitoring: target 32 s; alert if average drifts more than +/- 2 s over 20 shots.
+Dimensional tolerance on critical housing width: +/- 0.15 mm measured after 24 h conditioning.

@@ -10,6 +10,7 @@ logs/
 
 # Quelltexte (Benutzerprojekt)
 txt_extracted/
+!examples/injection_molding_demo/txt_extracted/
 dokumente/
 analysen/
 
