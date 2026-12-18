@@ -1,5 +1,9 @@
 # ME-System — Metasystem Units
 
+[![CI](https://github.com/StefanRohringer/me-system/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanRohringer/me-system/actions/workflows/ci.yml) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
+> **Try it in 2 seconds:** `python3 examples/injection_molding_demo/run_demo.py` (runs a self-contained demo with sample technical docs in a temp directory).
+
 **Deterministic knowledge network from technical documents. No LLM. No training. No cloud.**
 
 > *Inspired by cybernetics, OODA and VSM, but neither — a 12×7 deterministic knowledge matrix.*
